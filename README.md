@@ -21,11 +21,14 @@ Bu proje, **STM32F103C8T6 (Blue Pill)** mikrodenetleyicisi kullanılarak donanı
 
 ![STM32CubeMX Pin Konfigürasyonu](resimler/ioc_ekrani.png)
 
+### 🔌 Devre Şeması
+![Devre Şeması ve Kurulum](resimler/devre_semasi.jpg)
+
 ---
 
 ## 🕹️ Çalışma Modları ve Menü Yapısı
 
-Sistem açılışta 3 saniye boyunca ekip üyelerinin isimlerini gösteren bir karşılama ekranıyla başlar. Ardından buton kesmesi ile tetiklenen 4 ana mod ve 1 koruma modu arasında geçiş yapar:
+Sistem açılışta 3 saniye boyunca ekip üyelerinin isimlerini gösteren bir karşılama ekranıyla başlar. Ardından buton kesmesi ile tetiklenen 4 ana mod and 1 koruma modu arasında geçiş yapar:
 
 | Mod Adı | Açıklama |
 | :--- | :--- |
@@ -41,8 +44,7 @@ Sistem açılışta 3 saniye boyunca ekip üyelerinin isimlerini gösteren bir k
 
 ### 1. Donanım ve Devre Kurulumu
 Sistemin genel donanım mimarisi, bağlantıları ve test ortamının kurulumu:
-![Donanım Genel Bilgi](resimler/donanım_info.JPEG)
-![Devre Şeması ve Kurulum](resimler/devre_semasi.jpg)
+![Donanım Genel Bilgi](resimler/donanim_info.JPEG)
 
 ### 2. Menü Arayüzü ve OLED Ekranı
 OLED ekran üzerinde aktif mod, hesaplanan RPM (Nominal hız kontrolü dahil), motor voltajı ve çekilen anlık akım dinamik olarak yazdırılır:
