@@ -41,7 +41,7 @@ Sistem açılışta 3 saniye boyunca ekip üyelerinin isimlerini gösteren bir k
 
 ### 1. Donanım ve Devre Kurulumu
 Sistemin genel donanım mimarisi, bağlantıları ve test ortamının kurulumu:
-![Donanım Genel Bilgi](resimler/donanam_info.JPEG)
+![Donanım Genel Bilgi](resimler/donanım_info.JPEG)
 ![Devre Şeması ve Kurulum](resimler/devre_semasi.jpg)
 
 ### 2. Menü Arayüzü ve OLED Ekranı
@@ -50,7 +50,7 @@ OLED ekran üzerinde aktif mod, hesaplanan RPM (Nominal hız kontrolü dahil), m
 
 ### 3. Çalışma ve Güvenlik Testleri
 Farklı çalışma modları ve akım koruma sınırlarının test anlarına ait görseller:
-* **İleri Yön Hız Kontrolü:** `![İleri Yön Testi](resimler/ileri_yon.JPEG)` 
+* **İleri Yön Hız Kontrolü:** ![İleri Yön Testi](resimler/ileri_yon.JPEG)
 * **Akım Koruma (Stall) Testi:** ![Akım Koruma Testi](resimler/kilitlenme_testi.JPEG)
 * **Otonom 4-Bölge (4Q) Çalışma Testi:** ![Otonom Mod Testi](resimler/4q_testi.JPEG)
 
